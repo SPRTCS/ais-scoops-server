@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "version": 2026111801,
-  "updated": "2026-11-18",
+  "version": 2026121101,
+  "updated": "2026-12-11",
   "defaults": {
     "anthropic": {"model": "claude-haiku-5-5", "escalation": "claude-sonnet-5-5"},
     "openai": {"model": "gpt-6-luna", "escalation": "gpt-6.2-sol"}
@@ -29,9 +29,13 @@
     {"id": "gpt-6.2-sol", "label": "GPT-6.2 Sol", "provider": "openai", "hint": "Stark, Allrounder", "rank": 30,
      "price": {"input": 2.00, "output": 10.00, "cache_read": 0.10, "cache_write": 2.00},
      "routes": ["api", "chatgpt_abo"], "replaces": ["gpt-6.1-sol"]},
-    {"id": "gpt-6.2-astra", "label": "GPT-6.2 Astra", "provider": "openai", "hint": "Am stärksten, teuer", "rank": 40,
+    {"id": "gpt-6.2-astra", "label": "GPT-6.2 Astra", "provider": "openai", "hint": "Vorgänger, wird bald abgelöst",
+     "hint_en": "Previous version, retiring soon", "rank": 40,
      "price": {"input": 8.00, "output": 40.00, "cache_read": 0.40, "cache_write": 8.00},
      "routes": ["api", "chatgpt_abo"], "replaces": ["gpt-6-astra"]},
+    {"id": "gpt-6.3-astra", "label": "GPT-6.3 Astra", "provider": "openai", "hint": "Am stärksten, teuer", "rank": 40,
+     "price": {"input": 8.00, "output": 40.00, "cache_read": 0.40, "cache_write": 8.00},
+     "routes": ["api", "chatgpt_abo"]},
 
     {"id": "gpt-6.1-sol", "label": "GPT-6.1 Sol", "provider": "openai", "rank": 29, "deprecated": true,
      "price": {"input": 2.00, "output": 10.00, "cache_read": 0.20, "cache_write": 2.00}},
