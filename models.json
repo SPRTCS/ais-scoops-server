@@ -1,10 +1,10 @@
 {
   "schema": 1,
-  "version": 2026122101,
-  "updated": "2026-12-21",
+  "version": 2026122201,
+  "updated": "2026-12-22",
   "defaults": {
-    "anthropic": {"model": "claude-haiku-5-5", "escalation": "claude-sonnet-5-5"},
-    "openai": {"model": "gpt-6-luna", "escalation": "gpt-6.2-sol"}
+    "anthropic": {"model": "claude-opus-5-6", "escalation": "claude-opus-5-6"},
+    "openai": {"model": "gpt-6.2-sol", "escalation": "gpt-6.3-astra"}
   },
   "models": [
     {"id": "claude-haiku-5-5", "label": "Haiku 5.5", "provider": "anthropic", "hint": "Schnell & günstig", "rank": 10,

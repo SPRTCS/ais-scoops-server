@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "part": "extra",
+  "version": 2026122201,
+  "updated": "2026-12-22",
+  "defaults": {
+    "xai": {"model": "grok-4.7", "escalation": "grok-4.7"},
+    "google": {"model": "gemini-4-neon", "escalation": "gemini-4-carbon"}
+  },
+  "models": [
+    {"id": "grok-4.3", "label": "Grok 4.3", "provider": "xai", "hint": "Schnell & günstig", "rank": 10,
+     "price": {"input": 1.25, "output": 2.50, "cache_read": 0.20, "cache_write": 1.25},
+     "routes": ["api"]},
+    {"id": "grok-4.7", "label": "Grok 4.7", "provider": "xai", "hint": "Am stärksten", "rank": 30,
+     "price": {"input": 2.00, "output": 6.00, "cache_read": 0.50, "cache_write": 2.00},
+     "routes": ["api", "grok_abo"]},
+
+    {"id": "gemini-4-hydrogen", "label": "Gemini 4 Hydrogen", "provider": "google", "hint": "Schnell & günstig",
+     "rank": 10, "price": {"input": 1.50, "output": 7.50, "cache_read": 0.075, "cache_write": 1.50},
+     "routes": ["api", "gemini_abo"]},
+    {"id": "gemini-4-neon", "label": "Gemini 4 Neon", "provider": "google", "hint": "Stark & schnell", "rank": 20,
+     "price": {"input": 3.00, "output": 15.00, "cache_read": 0.15, "cache_write": 3.00},
+     "routes": ["api", "gemini_abo"]},
+    {"id": "gemini-4-carbon", "label": "Gemini 4 Carbon", "provider": "google", "hint": "Am stärksten, teuer", "rank": 30,
+     "price": {"input": 4.00, "output": 20.00, "cache_read": 0.20, "cache_write": 4.00},
+     "routes": ["api", "gemini_abo"]}
+  ]
+}
